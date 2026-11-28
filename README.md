@@ -6,6 +6,8 @@ It suits stores that take product questions and orders over WhatsApp and want th
 
 Product page: [kishansavaliya.com/magento-2-whatsapp.html](https://kishansavaliya.com/magento-2-whatsapp.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ## Features
 
 - Floating button on all pages except checkout with a configurable phone number, pre-filled message, hover text (shown on hover and keyboard focus, opening toward the page) and position (bottom right, bottom left, top right, top left). It uses z-index 30, hides while a drawer, dialog, modal, open search or mobile menu is shown (on phones and tablets while a form field has focus, and on phones while the filter panel is open), fades out while it would cover the layered navigation toggle, filter controls, toolbar sorter or pager (or any element with `data-panth-float-avoid`), and moves up above bottom notification bars through `--panth-bottom-bar-offset`. Floating elements share one bottom stack per side: back-to-top sits at the bottom, the WhatsApp button above it, the EU withdrawal tab (phones and tablets) above that. Each element adds `--panth-bottom-bar-offset` (bottom notification bars), the slot variables `--panth-float-slot-btt-<side>` and `--panth-float-slot-wa-<side>` of the elements below it, and `--panth-float-edge` (24px, 16px below 768px).
