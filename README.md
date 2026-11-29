@@ -132,6 +132,10 @@ The module creates no database tables. Its configuration values remain in `core_
 - Email: kishansavaliyakb@gmail.com
 - Bug reports: [GitHub issues](https://github.com/mage2sk/module-whatsapp/issues)
 
+## Community
+
+Join [CTRL + ALT + AI](https://discord.gg/jkpZJfQGYP), a free Discord community to share prompts, compare AI tools, and learn from real experiments with agents and automation.
+
 ## Documentation
 
 - [USER_GUIDE.md](USER_GUIDE.md): installation, configuration of each element, colour customisation through `theme-config.json` and troubleshooting.
